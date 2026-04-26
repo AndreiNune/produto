@@ -1,0 +1,10 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: produto
+  mongodb:
+    uri: mongodb://localhost:27017/fatec
+  data:
+    mongodb:
+      auto-index-creation: true
